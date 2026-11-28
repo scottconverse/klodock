@@ -4,6 +4,8 @@ Desktop GUI for [OpenClaw](https://github.com/openclaw/openclaw) — zero termin
 
 KloDock lets non-technical users install, configure, personalize, and manage an OpenClaw AI agent through a visual interface. No command line, no JSON files, no markdown editing. Download, run the wizard, talk to your agent.
 
+**Latest release:** [KloDock v1.3.0](https://github.com/scottconverse/klodock/releases/tag/v1.3.0) for Windows, macOS, and Linux.
+
 > **Windows:** SmartScreen may show "Windows protected your PC" — click **More info → Run anyway**. This is normal for unsigned open-source apps.
 > **macOS:** Right-click the app → **Open** on first launch (Gatekeeper warning for unsigned apps).
 
